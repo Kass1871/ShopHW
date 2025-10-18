@@ -1,0 +1,32 @@
+.card{
+    background: black;
+    color: white;
+    width: 10vw;
+    height: fit-content;
+    min-height: 20vh;
+    align-content: center;
+    border: 2px white solid;
+    border-radius: 5px;
+}
+
+button{
+    color: black;
+    margin: 0 10px 0 10px;
+    width: 35px;
+    border: #a1a1a1 solid 3px;
+    border-radius: 5px;
+}
+
+.toggle-desc{
+    width: fit-content;
+    margin-top: 10px;
+}
+
+.description {
+    margin-top: 8px;
+    font-size: 0.9rem;
+    color: white;
+    max-width: 90%;
+    line-height: 1.2;
+    word-wrap: break-word;
+}
